@@ -1,0 +1,53 @@
+:root {
+  --cor-primaria: #B497E7;
+  --cor-secundaria: #4a2191;
+  --cor-terciaria: #8558d1;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.btn-menu {
+  background-color: var(--cor-primaria);
+}
+
+.btn-menu:hover {
+  background-color: var(--cor-secundaria);
+}
+
+.btn-menu-ativo {
+  background-color: var(--cor-terciaria);
+}
+
+
+.cartao {
+  background-color: var(--cor-primaria);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+.tecla {
+  background-color: var(--cor-secundaria);
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.tecla:hover {
+  background-color: var(--cor-terciaria);
+}
+
+
+.icone-topo:hover {
+  background-color: #a055da; 
+}
+
+
+.fundo-principal {
+  background-image: url("../images/imagem-bg.jpg");
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+}
